@@ -1,0 +1,91 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar container */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 30px;
+      background: #76e4ba;
+      color: #030303;
+      position: relative;
+    }
+
+    /* Logo image */
+    .logo img {
+      height: 40px;
+      width: 100px;
+    }
+
+    /* Nav links */
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #141414;
+      font-size: 16px;
+      transition: 0.3s;
+            margin-right: 100px;
+margin: 30px;
+    }
+
+    .nav-links a:hover {
+      color: #e8ebf0;
+    }
+
+    /* Hamburger menu */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle div {
+      width: 25px;
+      height: 3px;
+      background: #030303;
+      margin: 4px;
+      transition: 0.3s;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .nav-links {
+        position: absolute;
+        top: 60px;
+        right: -100%;
+        background: #e9dfdf;
+        flex-direction: column;
+        width: 200px;
+        text-align: right;
+        transition: right 0.3s ease-in;
+        padding: 20px;
+      }
+
+      .nav-links.active {
+        right: 0;
+      }
+
+      .nav-links li {
+        margin: 15px 0;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+    }
+  
